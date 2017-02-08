@@ -75,6 +75,8 @@ Starting php-fpm  done
 ```
 php-fpm 可用参数 start|stop|force-quit|restart|reload|status
 
+添加 PHP 命令到环境变量
+编辑 ~/.bash_profile，将：
 ```
 PATH=$PATH:$HOME/bin
 改为：
