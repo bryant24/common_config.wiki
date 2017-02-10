@@ -1,4 +1,6 @@
-```/etc/yum.repos.d/OpenResty.repo```
+```
+/etc/yum.repos.d/OpenResty.repo
+```
 
 ```
 [openresty]
