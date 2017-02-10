@@ -1,6 +1,6 @@
 /etc/yum.repos.d/OpenResty.repo
 
-
+```
 [openresty]
 name=Official OpenResty Repository
 baseurl=https://openresty.org/yum/openresty/openresty/epel-$releasever-$basearch/
@@ -9,3 +9,4 @@ gpgcheck=1
 gpgkey=https://copr-be.cloud.fedoraproject.org/results/openresty/openresty/pubkey.gpg
 enabled=1
 enabled_metadata=1
+```
