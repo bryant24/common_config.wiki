@@ -26,6 +26,8 @@ net.ipv4.tcp_max_orphans = 262144
 net.ipv4.tcp_max_syn_backlog = 262144
 net.ipv4.tcp_synack_retries = 2
 net.ipv4.tcp_syn_retries = 2
+
+#sysctl -p
 ```
 
 4,加入开机启动
