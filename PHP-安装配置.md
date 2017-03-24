@@ -20,40 +20,7 @@ rpm -Uvh http://dl.fedoraproject.org/pub/epel/6/x86_64/epel-release-6-8.noarch.r
 ```
 # cd /usr/local/src/php-5.6.0/
 
-./configure \
---prefix=/usr/local/php56 \
---with-config-file-path=/usr/local/php56/etc \
---enable-inline-optimization \
---disable-debug \
---disable-rpath \
---enable-shared \
---enable-opcache \
---enable-fpm \
---with-fpm-user=www \
---with-fpm-group=www \
---with-mysql=mysqlnd \
---with-mysqli=mysqlnd \
---with-pdo-mysql=mysqlnd \
---with-gettext \
---enable-mbstring \
---with-iconv \
---with-mcrypt \
---with-mhash \
---with-openssl \
---enable-bcmath \
---enable-soap \
---with-libxml-dir \
---enable-pcntl \
---enable-shmop \
---enable-sysvmsg \
---enable-sysvsem \
---enable-sysvshm \
---enable-sockets \
---with-curl \
---with-zlib \
---enable-zip \
---with-bz2 \
---with-readline
+'./configure'  '--prefix=/usr/local/php' '--with-config-file-path=/usr/local/php/etc' '--with-bz2' '--with-curl' '--enable-ftp' '--enable-sockets' '--disable-ipv6' '--with-gd' '--with-jpeg-dir=/usr/local' '--with-png-dir=/usr/local' '--with-freetype-dir=/usr/local' '--enable-gd-native-ttf' '--with-iconv-dir=/usr/local' '--enable-mbstring' '--enable-calendar' '--with-gettext' '--with-libxml-dir=/usr/local' '--with-zlib' '--with-pdo-mysql=mysqlnd' '--with-mysqli=mysqlnd' '--with-mysql=mysqlnd' '--enable-dom' '--enable-xml' '--enable-fpm' '--with-libdir=lib64' '--enable-bcmath' '--enable-opcache'
 
 ```
 
