@@ -30,14 +30,14 @@ rpm -Uvh http://dl.fedoraproject.org/pub/epel/6/x86_64/epel-release-6-8.noarch.r
 ```
 
 ```
-# cp php.ini-development /usr/local/php56/etc/php.ini
-# cp /usr/local/php56/etc/php-fpm.conf.default /usr/local/php56/etc/php-fpm.conf
-# cp sapi/fpm/init.d.php-fpm /etc/init.d/php-fpm56
+# cp php.ini-development /usr/local/php/etc/php.ini
+# cp /usr/local/php56/etc/php-fpm.conf.default /usr/local/php/etc/php-fpm.conf
+# cp sapi/fpm/init.d.php-fpm /etc/init.d/php-fpm
 # chmod +x /etc/init.d/php-fpm56
 ```
 
 ```
-# service php-fpm56 start
+# service php-fpm start
 Starting php-fpm  done
 ```
 php-fpm 可用参数 start|stop|force-quit|restart|reload|status
@@ -47,7 +47,7 @@ php-fpm 可用参数 start|stop|force-quit|restart|reload|status
 ```
 PATH=$PATH:$HOME/bin
 改为：
-PATH=$PATH:$HOME/bin:/usr/local/php56/bin
+PATH=$PATH:$HOME/bin:/usr/local/php/bin
 
 # . ~/.bash_profile
 ```
