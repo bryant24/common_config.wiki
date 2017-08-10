@@ -33,7 +33,7 @@ rpm -Uvh http://dl.fedoraproject.org/pub/epel/6/x86_64/epel-release-6-8.noarch.r
 # cp php.ini-development /usr/local/php/etc/php.ini
 # cp /usr/local/php/etc/php-fpm.conf.default /usr/local/php/etc/php-fpm.conf
 # cp sapi/fpm/init.d.php-fpm /etc/init.d/php-fpm
-# chmod +x /etc/init.d/php-fpm56
+# chmod +x /etc/init.d/php-fpm
 ```
 
 ```
