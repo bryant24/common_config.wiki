@@ -19,8 +19,10 @@ fdisk -l
 mkfs -t ext4 /dev/sdb1
 ```
 
-4、自动挂载
+4、手动挂载和自动挂载
 ```
+mount /dev/sdb1  /data
+
 vi /etc/fstab
 /dev/sdb1  /data ext4 defaults 0 1
 ```
