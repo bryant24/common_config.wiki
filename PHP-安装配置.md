@@ -1,11 +1,11 @@
 ```
-# wget http://cn2.php.net/distributions/php-5.6.0.tar.xz
-# xz -d php-5.6.0.tar.xz
-# tar xf php-5.6.0.tar -C /usr/local/src/
+# wget http://cn2.php.net/distributions/php-5.6.20.tar.xz
+# xz -d php-5.6.20.tar.xz
+# tar xf php-5.6.20.tar -C /usr/local/src/
 ```
 
 ```
-rpm -Uvh http://dl.fedoraproject.org/pub/epel/6/x86_64/epel-release-6-8.noarch.rpm
+rpm -Uvh https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
 ```
 
 ```
@@ -18,7 +18,7 @@ rpm -Uvh http://dl.fedoraproject.org/pub/epel/6/x86_64/epel-release-6-8.noarch.r
 ```
 
 ```
-# cd /usr/local/src/php-5.6.0/
+# cd /usr/local/src/php-5.6.20/
 
 './configure'  '--prefix=/usr/local/php' '--with-config-file-path=/usr/local/php/etc' '--with-bz2' '--with-curl' '--enable-ftp' '--enable-sockets' '--disable-ipv6' '--with-gd' '--with-jpeg-dir=/usr/local' '--with-png-dir=/usr/local' '--with-freetype-dir=/usr/local' '--enable-gd-native-ttf' '--with-iconv-dir=/usr/local' '--enable-mbstring' '--enable-calendar' '--with-gettext' '--with-libxml-dir=/usr/local' '--with-zlib' '--with-pdo-mysql=mysqlnd' '--with-mysqli=mysqlnd' '--with-mysql=mysqlnd' '--enable-dom' '--enable-xml' '--enable-fpm' '--with-libdir=lib64' '--enable-bcmath' '--enable-opcache'
 
