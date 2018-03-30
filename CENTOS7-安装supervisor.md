@@ -22,6 +22,8 @@ echo_supervisor_conf > /etc/supervisor/supervisord.conf
 
 ## systemctl服务:
 ```
+vi /usr/lib/systemd/system/supervisor.service
+
 # supervisord service for systemd (CentOS 7.0+)
 # by ET-CS (https://github.com/ET-CS)
 [Unit]
