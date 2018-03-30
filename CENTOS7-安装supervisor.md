@@ -15,7 +15,7 @@ pip install supervisor
 
 ## 配置
 ```
-echo_supervisor_conf > /etc/supervisor/supervisord.conf
+echo_supervisord_conf > /etc/supervisor/supervisord.conf
 ```
 
 
