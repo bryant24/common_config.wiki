@@ -32,7 +32,7 @@ Description=Supervisor daemon
 
 [Service]
 Type=forking
-ExecStart=/usr/bin/supervisord -c /etc/supervisord.conf
+ExecStart=/usr/bin/supervisord -c /etc/supervisor/supervisord.conf
 ExecStop=/usr/bin/supervisorctl $OPTIONS shutdown
 ExecReload=/usr/bin/supervisorctl $OPTIONS reload
 KillMode=process
