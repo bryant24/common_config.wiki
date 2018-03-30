@@ -1,19 +1,19 @@
-##下载
+## 下载
 ```
 https://pypi.python.org/pypi/pip
 ```
 
-##安装pip
+## 安装pip
 ```
 python setup.py install
 ```
 
-##安装supervisor
+## 安装supervisor
 ```
 pip install supervisor
 ```
 
-##配置
+## 配置
 ```
 echo_supervisor_conf > /etc/supervisor/supervisord.conf
 ```
