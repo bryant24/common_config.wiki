@@ -18,4 +18,4 @@ export DP_Key="Token字符串"
  ~/.acme.sh/acme.sh --issue -d yourdomain.com -d *.yourdomain.com --dns dns_dp
 ```
 
-5.自动续约后要进行reload nginx
+5. 自动续约后要进行reload nginx
