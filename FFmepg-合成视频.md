@@ -1,5 +1,5 @@
 ```
-ffmpeg -threads 2 -y -r 25 -vcodec libx264 -t 10 -i /tmpdir/image%04d.jpg   output.mp4
+ffmpeg -threads 2 -y -r 25 -vcodec libx264 -t 10 -i /tmpdir/image%04d.jpg -b 5000k  output.mp4
 
 
 参数的解释含义：
