@@ -1,5 +1,5 @@
 ```
-ffmpeg -threads2 -y -r 25 -i /tmpdir/image%04d.jpg  output.mp4
+ffmpeg -threads 2 -y -r 25 -i /tmpdir/image%04d.jpg  output.mp4
 
 
 参数的解释含义：
