@@ -1,5 +1,5 @@
 ```
-ffmpeg -threads 2 -y -r 25 -i /tmpdir/image%04d.jpg  output.mp4
+ffmpeg -threads 2 -y -r 25 -vcodec libx264 -t 10 -i /tmpdir/image%04d.jpg   output.mp4
 
 
 参数的解释含义：
@@ -13,6 +13,10 @@ ffmpeg -threads 2 -y -r 25 -i /tmpdir/image%04d.jpg  output.mp4
 -i /tmpdir/image%04d.jpg 输入图片文件，图片文件保存为 image0001.jpg image0002.jpg ….
 
 -i audio.mp3 输入的音频文件
+
+-vcode 编码格式libx264 
+
+-b 指定200k码率 
 
 -absf aac_adtstoasc 将结果的音频格式转为faac格式时需要这个选项。
 
